@@ -1,0 +1,12 @@
+{
+  "name": "allen-pharmacy",
+  "version": "1.0.0",
+  "description": "Allen Pharmacy - San Diego, CA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
